@@ -7,14 +7,14 @@
 | CIF | 11588780 |
 | Brand | Carrefour |
 | Status | activ |
-| Location | Bucuresti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-29 |
 
 ## Current Job Listings (63)
 
-_Generated: 2026-11-28T14:42:44.374Z_
+_Generated: 2026-11-29T14:42:52.111Z_
 
 ### Lucrator Universal Produse Proaspete Hiper
 
@@ -223,7 +223,7 @@ _Generated: 2026-11-28T14:42:44.374Z_
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6858](https://carrefour.ro/corporate/cariere/detalii/6858)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Focsani
 - **Status:** scraped
 
 ### Manager Adjunct Supermarket
@@ -237,7 +237,7 @@ _Generated: 2026-11-28T14:42:44.374Z_
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6859](https://carrefour.ro/corporate/cariere/detalii/6859)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Focsani
 - **Status:** scraped
 
 ### Preparator Peste
@@ -286,7 +286,7 @@ _Generated: 2026-11-28T14:42:44.374Z_
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6849](https://carrefour.ro/corporate/cariere/detalii/6849)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Focsani
 - **Status:** scraped
 
 ### Lucrator Universal Produse Proaspete Hiper
@@ -348,13 +348,13 @@ _Generated: 2026-11-28T14:42:44.374Z_
 ### CASIER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3447992](https://mediere.anofm.ro/app/module/mediere/job/3447992)
-- **Location:** România
+- **Location:** TARGOVISTE
 - **Status:** scraped
 
 ### LUCRATOR COMERCIAL
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3447974](https://mediere.anofm.ro/app/module/mediere/job/3447974)
-- **Location:** România
+- **Location:** TARGOVISTE
 - **Status:** scraped
 
 ### MANIPULANT MARFURI
@@ -396,7 +396,7 @@ _Generated: 2026-11-28T14:42:44.374Z_
 ### BRUTAR
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3437066](https://mediere.anofm.ro/app/module/mediere/job/3437066)
-- **Location:** România
+- **Location:** TARGU JIU
 - **Status:** scraped
 
 ### BRUTAR
