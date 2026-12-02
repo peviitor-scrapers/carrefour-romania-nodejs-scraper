@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
-## Current Job Listings (63)
+## Current Job Listings (50)
 
-_Generated: 2026-11-30T17:41:23.439Z_
+_Generated: 2026-12-02T00:39:12.804Z_
 
 ### Lucrator Universal Produse Proaspete Hiper
 
@@ -296,23 +296,10 @@ _Generated: 2026-11-30T17:41:23.439Z_
 - **Location:** Craiova
 - **Status:** scraped
 
-### Bucatar Hipermarket
-
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6841](https://carrefour.ro/corporate/cariere/detalii/6841)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
 ### CASIER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3458638](https://mediere.anofm.ro/app/module/mediere/job/3458638)
 - **Location:** România
-- **Status:** scraped
-
-### CASIER
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3457259](https://mediere.anofm.ro/app/module/mediere/job/3457259)
-- **Location:** BOTOSANI
 - **Status:** scraped
 
 ### MANIPULANT MARFURI
@@ -345,18 +332,6 @@ _Generated: 2026-11-30T17:41:23.439Z_
 - **Location:** România
 - **Status:** scraped
 
-### CASIER
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3447992](https://mediere.anofm.ro/app/module/mediere/job/3447992)
-- **Location:** TARGOVISTE
-- **Status:** scraped
-
-### LUCRATOR COMERCIAL
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3447974](https://mediere.anofm.ro/app/module/mediere/job/3447974)
-- **Location:** TARGOVISTE
-- **Status:** scraped
-
 ### MANIPULANT MARFURI
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3444598](https://mediere.anofm.ro/app/module/mediere/job/3444598)
@@ -373,60 +348,6 @@ _Generated: 2026-11-30T17:41:23.439Z_
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3438570](https://mediere.anofm.ro/app/module/mediere/job/3438570)
 - **Location:** România
-- **Status:** scraped
-
-### BUCATAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3438388](https://mediere.anofm.ro/app/module/mediere/job/3438388)
-- **Location:** România
-- **Status:** scraped
-
-### BRUTAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3438383](https://mediere.anofm.ro/app/module/mediere/job/3438383)
-- **Location:** România
-- **Status:** scraped
-
-### MANIPULANT MARFURI
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3438374](https://mediere.anofm.ro/app/module/mediere/job/3438374)
-- **Location:** România
-- **Status:** scraped
-
-### BRUTAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3437066](https://mediere.anofm.ro/app/module/mediere/job/3437066)
-- **Location:** TARGU JIU
-- **Status:** scraped
-
-### BRUTAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3436590](https://mediere.anofm.ro/app/module/mediere/job/3436590)
-- **Location:** România
-- **Status:** scraped
-
-### MANIPULANT MARFURI
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3429959](https://mediere.anofm.ro/app/module/mediere/job/3429959)
-- **Location:** România
-- **Status:** scraped
-
-### MANIPULANT MARFURI
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3422814](https://mediere.anofm.ro/app/module/mediere/job/3422814)
-- **Location:** România
-- **Status:** scraped
-
-### BUCATAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3418819](https://mediere.anofm.ro/app/module/mediere/job/3418819)
-- **Location:** România
-- **Status:** scraped
-
-### BUCATAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3396647](https://mediere.anofm.ro/app/module/mediere/job/3396647)
-- **Location:** TIMISOARA
 - **Status:** scraped
 
 ### BUCATAR
