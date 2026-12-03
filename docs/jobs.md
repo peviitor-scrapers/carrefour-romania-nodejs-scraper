@@ -10,11 +10,18 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
-## Current Job Listings (50)
+## Current Job Listings (57)
 
-_Generated: 2026-12-02T00:39:12.804Z_
+_Generated: 2026-12-03T05:51:00.985Z_
+
+### Operator Supraveghere
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6892](https://carrefour.ro/corporate/cariere/detalii/6892)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
 
 ### Lucrator Universal Produse Proaspete Hiper
 
@@ -149,18 +156,18 @@ _Generated: 2026-12-02T00:39:12.804Z_
 - **Location:** Deva
 - **Status:** scraped
 
-### Lucrator Universal Produse Proaspete Market
-
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6868](https://carrefour.ro/corporate/cariere/detalii/6868)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
 ### Lucrator Universal Hiper
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6869](https://carrefour.ro/corporate/cariere/detalii/6869)
 - **Work Mode:** on-site
 - **Location:** Ramnicu Valcea
+- **Status:** scraped
+
+### Lucrator Universal Produse Proaspete Market
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6868](https://carrefour.ro/corporate/cariere/detalii/6868)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Lucrator Universal Produse Proaspete Express
@@ -219,9 +226,9 @@ _Generated: 2026-12-02T00:39:12.804Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Lucrator Universal Produse Proaspete Hiper
+### Lucrator Universal Receptie Marfa Hiper
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6858](https://carrefour.ro/corporate/cariere/detalii/6858)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6859](https://carrefour.ro/corporate/cariere/detalii/6859)
 - **Work Mode:** on-site
 - **Location:** Focsani
 - **Status:** scraped
@@ -233,9 +240,9 @@ _Generated: 2026-12-02T00:39:12.804Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Lucrator Universal Receptie Marfa Hiper
+### Lucrator Universal Produse Proaspete Hiper
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6859](https://carrefour.ro/corporate/cariere/detalii/6859)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6858](https://carrefour.ro/corporate/cariere/detalii/6858)
 - **Work Mode:** on-site
 - **Location:** Focsani
 - **Status:** scraped
@@ -294,6 +301,42 @@ _Generated: 2026-12-02T00:39:12.804Z_
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6846](https://carrefour.ro/corporate/cariere/detalii/6846)
 - **Work Mode:** on-site
 - **Location:** Craiova
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3461507](https://mediere.anofm.ro/app/module/mediere/job/3461507)
+- **Location:** România
+- **Status:** scraped
+
+### BRUTAR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3461491](https://mediere.anofm.ro/app/module/mediere/job/3461491)
+- **Location:** România
+- **Status:** scraped
+
+### SORTATOR PRODUSE
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3460875](https://mediere.anofm.ro/app/module/mediere/job/3460875)
+- **Location:** BRASOV
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3460809](https://mediere.anofm.ro/app/module/mediere/job/3460809)
+- **Location:** BRASOV
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3460469](https://mediere.anofm.ro/app/module/mediere/job/3460469)
+- **Location:** BAIA MARE
+- **Status:** scraped
+
+### CASIER
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3460462](https://mediere.anofm.ro/app/module/mediere/job/3460462)
+- **Location:** BAIA MARE
 - **Status:** scraped
 
 ### CASIER
