@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (64)
+## Current Job Listings (65)
 
-_Generated: 2026-12-06T14:50:59.333Z_
+_Generated: 2026-12-07T17:47:57.275Z_
 
 ### Manager Magazin Supermarket
 
@@ -315,6 +315,12 @@ _Generated: 2026-12-06T14:50:59.333Z_
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6849](https://carrefour.ro/corporate/cariere/detalii/6849)
 - **Work Mode:** on-site
 - **Location:** Focsani
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3464922](https://mediere.anofm.ro/app/module/mediere/job/3464922)
+- **Location:** România
 - **Status:** scraped
 
 ### CASIER
