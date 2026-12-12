@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
 ## Current Job Listings (78)
 
-_Generated: 2026-12-11T22:37:50.985Z_
+_Generated: 2026-12-12T21:14:03.399Z_
 
 ### Manager Retail Media și Data Monetization
 
@@ -461,12 +461,6 @@ _Generated: 2026-12-11T22:37:50.985Z_
 - **Location:** România
 - **Status:** scraped
 
-### BUCATAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3462053](https://mediere.anofm.ro/app/module/mediere/job/3462053)
-- **Location:** România
-- **Status:** scraped
-
 ### MANIPULANT MARFURI
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3461507](https://mediere.anofm.ro/app/module/mediere/job/3461507)
@@ -512,6 +506,12 @@ _Generated: 2026-12-11T22:37:50.985Z_
 ### CASIER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3448824](https://mediere.anofm.ro/app/module/mediere/job/3448824)
+- **Location:** România
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3448815](https://mediere.anofm.ro/app/module/mediere/job/3448815)
 - **Location:** România
 - **Status:** scraped
 
