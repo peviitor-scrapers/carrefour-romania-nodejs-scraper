@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
-## Current Job Listings (77)
+## Current Job Listings (78)
 
-_Generated: 2026-12-19T11:13:13.459Z_
+_Generated: 2026-12-20T11:21:43.993Z_
 
 ### Lucrator Tehnic Intretinere
 
@@ -500,6 +500,12 @@ _Generated: 2026-12-19T11:13:13.459Z_
 ### BRUTAR
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3461491](https://mediere.anofm.ro/app/module/mediere/job/3461491)
+- **Location:** România
+- **Status:** scraped
+
+### CASIER
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3448824](https://mediere.anofm.ro/app/module/mediere/job/3448824)
 - **Location:** România
 - **Status:** scraped
 
