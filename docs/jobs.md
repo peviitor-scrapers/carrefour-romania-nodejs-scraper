@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (78)
+## Current Job Listings (79)
 
-_Generated: 2026-12-20T11:21:43.993Z_
+_Generated: 2026-12-21T13:45:34.327Z_
 
 ### Lucrator Tehnic Intretinere
 
@@ -401,6 +401,24 @@ _Generated: 2026-12-20T11:21:43.993Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
+### COFETAR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3474862](https://mediere.anofm.ro/app/module/mediere/job/3474862)
+- **Location:** România
+- **Status:** scraped
+
+### COFETAR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3474854](https://mediere.anofm.ro/app/module/mediere/job/3474854)
+- **Location:** România
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3474213](https://mediere.anofm.ro/app/module/mediere/job/3474213)
+- **Location:** România
+- **Status:** scraped
+
 ### MANIPULANT MARFURI
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473268](https://mediere.anofm.ro/app/module/mediere/job/3473268)
@@ -423,12 +441,6 @@ _Generated: 2026-12-20T11:21:43.993Z_
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473092](https://mediere.anofm.ro/app/module/mediere/job/3473092)
 - **Location:** România
-- **Status:** scraped
-
-### MANIPULANT MARFURI
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3472552](https://mediere.anofm.ro/app/module/mediere/job/3472552)
-- **Location:** CRAIOVA
 - **Status:** scraped
 
 ### ELECTRICIAN DE ÎNTRETINERE SI REPARATII
@@ -519,12 +531,6 @@ _Generated: 2026-12-20T11:21:43.993Z_
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3444598](https://mediere.anofm.ro/app/module/mediere/job/3444598)
 - **Location:** România
-- **Status:** scraped
-
-### MANIPULANT MARFURI
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3442945](https://mediere.anofm.ro/app/module/mediere/job/3442945)
-- **Location:** ALBA IULIA
 - **Status:** scraped
 
 ### COFETAR
