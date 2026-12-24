@@ -7,14 +7,21 @@
 | CIF | 11588780 |
 | Brand | Carrefour |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
+| Location | Bucuresti |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (77)
 
-_Generated: 2026-12-23T12:52:23.512Z_
+_Generated: 2026-12-24T12:56:54.187Z_
+
+### Cofetar
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6909](https://carrefour.ro/corporate/cariere/detalii/6909)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
 
 ### Lucrator Tehnic Intretinere
 
@@ -240,13 +247,6 @@ _Generated: 2026-12-23T12:52:23.512Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Casier Comercial Express
-
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6880](https://carrefour.ro/corporate/cariere/detalii/6880)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
 ### Casier Comercial Hiper
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6879](https://carrefour.ro/corporate/cariere/detalii/6879)
@@ -257,6 +257,13 @@ _Generated: 2026-12-23T12:52:23.512Z_
 ### Bucatar Hipermarket
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6878](https://carrefour.ro/corporate/cariere/detalii/6878)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
+
+### Casier Comercial Express
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6880](https://carrefour.ro/corporate/cariere/detalii/6880)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -282,18 +289,18 @@ _Generated: 2026-12-23T12:52:23.512Z_
 - **Location:** Timisoara
 - **Status:** scraped
 
-### Lucrator Universal Produse Proaspete Hiper
-
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6871](https://carrefour.ro/corporate/cariere/detalii/6871)
-- **Work Mode:** on-site
-- **Location:** Brasov
-- **Status:** scraped
-
 ### Lucrator Universal Receptie Marfa Hiper
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6872](https://carrefour.ro/corporate/cariere/detalii/6872)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
+- **Status:** scraped
+
+### Lucrator Universal Produse Proaspete Hiper
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6871](https://carrefour.ro/corporate/cariere/detalii/6871)
+- **Work Mode:** on-site
+- **Location:** Brasov
 - **Status:** scraped
 
 ### Lucrator Universal Express
@@ -324,18 +331,18 @@ _Generated: 2026-12-23T12:52:23.512Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Lucrator Universal Produse Proaspete Hiper
-
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6866](https://carrefour.ro/corporate/cariere/detalii/6866)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
-
 ### Operator Supraveghere
 
 - **URL:** [https://carrefour.ro/corporate/cariere/detalii/6865](https://carrefour.ro/corporate/cariere/detalii/6865)
 - **Work Mode:** on-site
 - **Location:** Galati
+- **Status:** scraped
+
+### Lucrator Universal Produse Proaspete Hiper
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6866](https://carrefour.ro/corporate/cariere/detalii/6866)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Brutar
@@ -421,12 +428,6 @@ _Generated: 2026-12-23T12:52:23.512Z_
 ### MANIPULANT MARFURI
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473095](https://mediere.anofm.ro/app/module/mediere/job/3473095)
-- **Location:** România
-- **Status:** scraped
-
-### MONTATOR PLACAJE INTERIOARE SI EXTERIOARE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3473092](https://mediere.anofm.ro/app/module/mediere/job/3473092)
 - **Location:** România
 - **Status:** scraped
 
