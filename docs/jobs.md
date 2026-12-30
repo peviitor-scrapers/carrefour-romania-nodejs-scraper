@@ -7,14 +7,21 @@
 | CIF | 11588780 |
 | Brand | Carrefour |
 | Status | activ |
-| Location | Bucuresti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-29 |
+| Last Scraped | 2026-12-30 |
 
-## Current Job Listings (69)
+## Current Job Listings (74)
 
-_Generated: 2026-12-29T14:10:39.966Z_
+_Generated: 2026-12-30T13:20:31.709Z_
+
+### Bucatar Hipermarket
+
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6911](https://carrefour.ro/corporate/cariere/detalii/6911)
+- **Work Mode:** on-site
+- **Location:** Timisoara
+- **Status:** scraped
 
 ### Lucrator Universal Produse Proaspete Market
 
@@ -156,16 +163,16 @@ _Generated: 2026-12-29T14:10:39.966Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Cofetar
+### Manager Magazin Supermarket
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6894](https://carrefour.ro/corporate/cariere/detalii/6894)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6895](https://carrefour.ro/corporate/cariere/detalii/6895)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Manager Magazin Supermarket
+### Cofetar
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6895](https://carrefour.ro/corporate/cariere/detalii/6895)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6894](https://carrefour.ro/corporate/cariere/detalii/6894)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -221,16 +228,16 @@ _Generated: 2026-12-29T14:10:39.966Z_
 
 ### Colector Comenzi Online
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6885](https://carrefour.ro/corporate/cariere/detalii/6885)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6886](https://carrefour.ro/corporate/cariere/detalii/6886)
 - **Work Mode:** on-site
-- **Location:** Ramnicu Valcea
+- **Location:** Bucuresti
 - **Status:** scraped
 
 ### Colector Comenzi Online
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6886](https://carrefour.ro/corporate/cariere/detalii/6886)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6885](https://carrefour.ro/corporate/cariere/detalii/6885)
 - **Work Mode:** on-site
-- **Location:** Bucuresti
+- **Location:** Ramnicu Valcea
 - **Status:** scraped
 
 ### Casier Comercial Hiper
@@ -275,16 +282,16 @@ _Generated: 2026-12-29T14:10:39.966Z_
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Manager Adjunct Supermarket
+### Lucrator Universal Market
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6876](https://carrefour.ro/corporate/cariere/detalii/6876)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6875](https://carrefour.ro/corporate/cariere/detalii/6875)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
 
-### Lucrator Universal Market
+### Manager Adjunct Supermarket
 
-- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6875](https://carrefour.ro/corporate/cariere/detalii/6875)
+- **URL:** [https://carrefour.ro/corporate/cariere/detalii/6876](https://carrefour.ro/corporate/cariere/detalii/6876)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
@@ -352,10 +359,34 @@ _Generated: 2026-12-29T14:10:39.966Z_
 - **Location:** Galati
 - **Status:** scraped
 
-### ANALIST CALITATE
+### CASIER
 
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3477511](https://mediere.anofm.ro/app/module/mediere/job/3477511)
-- **Location:** ALBA IULIA
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3479029](https://mediere.anofm.ro/app/module/mediere/job/3479029)
+- **Location:** România
+- **Status:** scraped
+
+### MACELAR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3479023](https://mediere.anofm.ro/app/module/mediere/job/3479023)
+- **Location:** România
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3479016](https://mediere.anofm.ro/app/module/mediere/job/3479016)
+- **Location:** România
+- **Status:** scraped
+
+### BUCATAR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3479010](https://mediere.anofm.ro/app/module/mediere/job/3479010)
+- **Location:** România
+- **Status:** scraped
+
+### MANIPULANT MARFURI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3477033](https://mediere.anofm.ro/app/module/mediere/job/3477033)
+- **Location:** DROBETA-TURNU SEVERIN
 - **Status:** scraped
 
 ### COFETAR
