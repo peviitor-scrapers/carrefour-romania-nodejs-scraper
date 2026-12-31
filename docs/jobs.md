@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, STR GARA HERĂSTRĂU, NR.4C, GREEN COURT BUCHAREST. CLADIREA B, ET.4-7 |
 | Website | [https://carrefour.ro](https://carrefour.ro) |
 | Careers | [https://carrefour.ro/corporate/cariere/cauta](https://carrefour.ro/corporate/cariere/cauta) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
-## Current Job Listings (74)
+## Current Job Listings (75)
 
-_Generated: 2026-12-30T13:20:31.709Z_
+_Generated: 2026-12-31T13:38:56.345Z_
 
 ### Bucatar Hipermarket
 
@@ -381,6 +381,12 @@ _Generated: 2026-12-30T13:20:31.709Z_
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3479010](https://mediere.anofm.ro/app/module/mediere/job/3479010)
 - **Location:** România
+- **Status:** scraped
+
+### ANALIST CALITATE
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3477511](https://mediere.anofm.ro/app/module/mediere/job/3477511)
+- **Location:** ALBA IULIA
 - **Status:** scraped
 
 ### MANIPULANT MARFURI
